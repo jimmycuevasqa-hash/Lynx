@@ -1,0 +1,23 @@
+{
+  "name": "lynx-web-tests",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small, agent-friendly Playwright web testing starter",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:ci": "playwright test --project=chromium --project=webkit",
+    "test:all": "playwright test",
+    "test:remote": "playwright test --config=playwright.remote.config.ts --project=chromium",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "install:browser": "playwright install chromium",
+    "cli": "playwright cli"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.60.0",
+    "@types/node": "22.19.20",
+    "typescript": "5.9.3"
+  }
+}
